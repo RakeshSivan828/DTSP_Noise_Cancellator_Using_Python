@@ -29,7 +29,7 @@ To perform **audio noise reduction and analysis** using Python by applying noise
 
 ---
 
-## 📚 THEORY
+## THEORY
 
 Noise in audio signals reduces clarity and quality. Noise reduction techniques remove unwanted components while preserving useful information.
 
